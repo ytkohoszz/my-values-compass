@@ -1890,6 +1890,134 @@ body.is-tablet .vc-root button.vc-btn-danger {
 	color: var(--text-faint);
 }
 
+/* ---------- Ecosystem → ACT 1-Tap Symbiosis Suggestions ---------- */
+
+.vc-symbiosis-card {
+	padding: 12px 14px;
+	gap: 8px;
+}
+
+.vc-symbiosis-strip {
+	display: flex;
+	flex-direction: column;
+	gap: 6px;
+}
+
+.vc-symbiosis-head {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 8px;
+	padding: 0 2px;
+}
+
+.vc-symbiosis-list {
+	display: flex;
+	flex-direction: column;
+	gap: 6px;
+}
+
+.vc-root button.vc-symbiosis-item {
+	width: 100%;
+	min-height: 34px;
+	padding: 6px 10px;
+	justify-content: flex-start;
+	text-align: left;
+	gap: 8px;
+	border-radius: var(--radius-sm, 10px);
+	background: var(--background-primary);
+	box-shadow: var(
+		--shadow-input,
+		0 0 0 0.5px var(--trans-faint-22, var(--background-modifier-border))
+	);
+}
+
+.vc-root button.vc-symbiosis-item:hover {
+	background: var(--trans-faint-08, var(--background-modifier-hover));
+	box-shadow: 0 0 0 0.5px color-mix(in oklab, var(--interactive-accent) 45%, var(--background-modifier-border));
+}
+
+.vc-symbiosis-plus {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	width: 18px;
+	height: 18px;
+	border-radius: 999px;
+	background: color-mix(in oklab, var(--interactive-accent) 14%, transparent);
+	color: var(--interactive-accent);
+	flex-shrink: 0;
+}
+
+.vc-symbiosis-plus svg {
+	width: 12px;
+	height: 12px;
+}
+
+.vc-symbiosis-text {
+	flex: 1 1 auto;
+	min-width: 0;
+	font-size: 0.82rem;
+	line-height: 1.35;
+	color: var(--text-normal);
+}
+
+.vc-symbiosis-domain {
+	flex-shrink: 0;
+	font-size: 0.74rem;
+	color: var(--icon-color, var(--text-muted));
+	white-space: nowrap;
+}
+
+.vc-widget-today-logs {
+	display: flex;
+	flex-direction: column;
+	gap: 4px;
+	padding-top: 2px;
+}
+
+.vc-widget-log-line {
+	display: flex;
+	align-items: center;
+	gap: 7px;
+	min-height: 24px;
+	font-size: 0.8rem;
+	color: var(--text-normal);
+}
+
+.vc-widget-log-check {
+	display: inline-flex;
+	align-items: center;
+	color: var(--color-green, #4aab80);
+	flex-shrink: 0;
+}
+
+.vc-widget-log-check svg {
+	width: 13px;
+	height: 13px;
+}
+
+.vc-widget-log-text {
+	flex: 1 1 auto;
+	min-width: 0;
+	white-space: nowrap;
+	overflow: hidden;
+	text-overflow: ellipsis;
+}
+
+.vc-widget-log-domain {
+	flex-shrink: 0;
+	font-size: 0.73rem;
+	color: var(--text-faint);
+	white-space: nowrap;
+}
+
+body.is-mobile .vc-root button.vc-symbiosis-item,
+body.is-tablet .vc-root button.vc-symbiosis-item {
+	min-height: 40px;
+	padding: 8px 12px;
+}
+
 @media (prefers-reduced-motion: reduce) {
 	.vc-root button.vc-btn,
 	.vc-root button.vc-btn-icon svg,
