@@ -1,9 +1,9 @@
 {
-	"id": "my-values-compass",
-	"name": "Values Compass",
-	"version": "0.2.6",
-	"minAppVersion": "1.5.0",
-	"description": "ACT-компас ценностей, горизонтов целей и ежедневных осмысленных действий.",
-	"author": "Egor",
-	"isDesktopOnly": false
+  "id": "my-values-compass",
+  "name": "Values Compass",
+  "version": "0.2.7",
+  "minAppVersion": "1.5.0",
+  "description": "ACT-компас ценностей, горизонтов целей и ежедневных осмысленных действий.",
+  "author": "Egor",
+  "isDesktopOnly": false
 }
