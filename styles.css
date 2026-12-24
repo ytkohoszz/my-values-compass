@@ -2018,6 +2018,94 @@ body.is-tablet .vc-root button.vc-symbiosis-item {
 	padding: 8px 12px;
 }
 
+/* ---------- Quiet Intelligence 2.0 (1-Line Significant Insight, p < 0.05) ---------- */
+
+.vc-root button.vc-quiet-insight {
+	width: 100%;
+	min-height: 34px;
+	padding: 6px 11px;
+	justify-content: space-between;
+	text-align: left;
+	gap: 10px;
+	border-radius: var(--radius-sm, 10px);
+	background: var(--background-primary);
+	box-shadow: var(
+		--shadow-input,
+		0 0 0 0.5px var(--trans-faint-22, var(--background-modifier-border))
+	);
+}
+
+.vc-root button.vc-quiet-insight:hover {
+	background: var(--trans-faint-08, var(--background-modifier-hover));
+	box-shadow: 0 0 0 0.5px color-mix(in oklab, var(--interactive-accent) 45%, var(--background-modifier-border));
+}
+
+.vc-quiet-insight-left {
+	display: inline-flex;
+	align-items: center;
+	gap: 6px;
+	min-width: 0;
+	flex: 1 1 auto;
+	overflow: hidden;
+}
+
+.vc-quiet-insight-ico {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	color: var(--interactive-accent);
+	flex-shrink: 0;
+}
+
+.vc-quiet-insight-ico svg {
+	width: 13px;
+	height: 13px;
+}
+
+.vc-quiet-insight-kicker {
+	flex-shrink: 0;
+	font-size: 0.76rem;
+	font-weight: var(--font-semibold, 600);
+	color: var(--icon-color, var(--text-muted));
+	white-space: nowrap;
+}
+
+.vc-quiet-insight-sep {
+	flex-shrink: 0;
+	color: var(--text-faint);
+	font-size: 0.76rem;
+}
+
+.vc-quiet-insight-text {
+	min-width: 0;
+	font-size: 0.8rem;
+	font-weight: var(--font-normal, 400);
+	color: var(--text-normal);
+	white-space: nowrap;
+	overflow: hidden;
+	text-overflow: ellipsis;
+}
+
+.vc-quiet-insight-meta {
+	flex-shrink: 0;
+	font-size: 0.73rem;
+	font-variant-numeric: tabular-nums;
+	color: var(--text-faint);
+	white-space: nowrap;
+}
+
+body.is-mobile .vc-root button.vc-quiet-insight,
+body.is-tablet .vc-root button.vc-quiet-insight {
+	min-height: 40px;
+	padding: 8px 12px;
+	flex-wrap: wrap;
+}
+
+body.is-mobile .vc-quiet-insight-text,
+body.is-tablet .vc-quiet-insight-text {
+	white-space: normal;
+}
+
 @media (prefers-reduced-motion: reduce) {
 	.vc-root button.vc-btn,
 	.vc-root button.vc-btn-icon svg,
