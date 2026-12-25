@@ -1823,7 +1823,7 @@ body.is-mobile .vc-inspector {
 .vc-widget-pulse-row {
 	display: flex;
 	align-items: center;
-	justify-content: space-between;
+	justify-content: flex-end;
 	gap: 10px;
 	padding: 9px 2px 0;
 	border-top: 1px solid var(--trans-faint-16, var(--background-modifier-border));
